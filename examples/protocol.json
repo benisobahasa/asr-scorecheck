@@ -1,0 +1,1 @@
+{"metric":"wer","aggregation":"corpus","lowercase":true,"strip_punctuation":true,"hyphen":"keep","cer_spaces":"count"}
