@@ -4,12 +4,14 @@ import json
 import os
 import sys
 
+from . import __version__
 from .check import applicable_faults, check, selftest
 from .protocol import Protocol
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="asr-scorecheck")
+    parser.add_argument("--version", action="version", version=f"asr-scorecheck {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
     run = sub.add_parser("run", help="check your scoring function")
     run.add_argument("target", help="module:function")

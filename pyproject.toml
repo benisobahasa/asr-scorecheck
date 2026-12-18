@@ -9,7 +9,21 @@ description = "Conformance checks for ASR scoring code (WER/CER)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+authors = [{ name = "Indah Rohmayani" }]
+keywords = ["asr", "speech-recognition", "wer", "cer", "testing", "research-software"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Testing",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/benisobahasa/asr-scorecheck"
+Issues = "https://github.com/benisobahasa/asr-scorecheck/issues"
 
 [project.optional-dependencies]
 dev = ["pytest", "jiwer"]

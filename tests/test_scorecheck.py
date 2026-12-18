@@ -48,3 +48,11 @@ def test_jiwer_adapters():
 
     assert all(r.passed for r in check(correct))
     assert not all(r.passed for r in check(averaged_per_utterance))
+
+
+def test_naive_regex_example_is_caught():
+    pytest.importorskip("jiwer")
+    from examples.naive_regex import score
+
+    failed = {r.case for r in check(score) if not r.passed}
+    assert {"vowel_signs", "reduplication_joined"} <= failed
